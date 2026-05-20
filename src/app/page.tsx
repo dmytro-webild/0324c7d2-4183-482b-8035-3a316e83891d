@@ -74,12 +74,12 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg?_wi=1",
           imageAlt: "Healthy Salad Bowl",
         },
         {
           id: "2",
-          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg?_wi=1",
           imageAlt: "Artisan Sandwich",
         },
         {
@@ -125,7 +125,7 @@ export default function LandingPage() {
           description: "Perfect macronutrient balance for peak performance.",
           bentoComponent: "reveal-icon",
           icon: Zap,
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg?_wi=2",
           imageAlt: "happy parent portrait dining",
         },
         {
@@ -133,7 +133,7 @@ export default function LandingPage() {
           description: "Healthy options that the whole family will love.",
           bentoComponent: "reveal-icon",
           icon: Users,
-          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg?_wi=2",
           imageAlt: "happy parent portrait dining",
         },
       ]}
