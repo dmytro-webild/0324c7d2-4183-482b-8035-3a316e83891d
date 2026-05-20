@@ -30,29 +30,17 @@ export default function LandingPage() {
       <NavbarStyleFullscreen
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Menu",
-          id: "/menu",
-        },
+          name: "Menu",          id: "/menu"},
         {
-          name: "About",
-          id: "/about",
-        },
+          name: "About",          id: "/about"},
         {
-          name: "Gallery",
-          id: "/gallery",
-        },
+          name: "Gallery",          id: "/gallery"},
         {
-          name: "Reserve",
-          id: "/reservations",
-        },
+          name: "Reserve",          id: "/reservations"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="Crunch Club"
     />
@@ -61,47 +49,26 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardRotatedCarousel
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       title="Freshness Without Compromise."
       description="Experience the premium, healthy taste of Crunch Club. Handcrafted sandwiches, artisanal burgers, and revitalizing juices, right in the heart of Senayan."
       buttons={[
         {
-          text: "View Our Menu",
-          href: "/menu",
-        },
+          text: "View Our Menu",          href: "/menu"},
       ]}
       carouselItems={[
         {
-          id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg?_wi=1",
-          imageAlt: "Healthy Salad Bowl",
-        },
+          id: "1",          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg",          imageAlt: "Healthy Salad Bowl"},
         {
-          id: "2",
-          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg?_wi=1",
-          imageAlt: "Artisan Sandwich",
-        },
+          id: "2",          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg",          imageAlt: "Artisan Sandwich"},
         {
-          id: "3",
-          imageSrc: "http://img.b2bpic.net/free-photo/fresh-organic-raspberry-smoothie-recipe_53876-105974.jpg",
-          imageAlt: "Fresh Green Juice",
-        },
+          id: "3",          imageSrc: "http://img.b2bpic.net/free-photo/fresh-organic-raspberry-smoothie-recipe_53876-105974.jpg",          imageAlt: "Fresh Green Juice"},
         {
-          id: "4",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-burger-tasty-with-vegetables-meat-inside-round-plate_140725-11602.jpg",
-          imageAlt: "Healthy Gourmet Burger",
-        },
+          id: "4",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-burger-tasty-with-vegetables-meat-inside-round-plate_140725-11602.jpg",          imageAlt: "Healthy Gourmet Burger"},
         {
-          id: "5",
-          imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-7763.jpg",
-          imageAlt: "Healthy Fresh Wraps",
-        },
+          id: "5",          imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll_1339-7763.jpg",          imageAlt: "Healthy Fresh Wraps"},
         {
-          id: "6",
-          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-fish-meal_23-2148494084.jpg",
-          imageAlt: "Snack Platter",
-        },
+          id: "6",          imageSrc: "http://img.b2bpic.net/free-photo/top-view-delicious-fish-meal_23-2148494084.jpg",          imageAlt: "Snack Platter"},
       ]}
     />
   </div>
@@ -113,28 +80,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Premium Ingredients",
-          description: "Sourced daily from local farmers for peak freshness.",
-          bentoComponent: "reveal-icon",
-          icon: Sparkles,
-          imageSrc: "http://img.b2bpic.net/free-photo/adult-enjoying-cocktail_52683-107593.jpg",
-          imageAlt: "happy parent portrait dining",
+          title: "Premium Ingredients",          description: "Sourced daily from local farmers for peak freshness.",          bentoComponent: "reveal-icon",          icon: Sparkles
         },
         {
-          title: "Athletic Focus",
-          description: "Perfect macronutrient balance for peak performance.",
-          bentoComponent: "reveal-icon",
-          icon: Zap,
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg?_wi=2",
-          imageAlt: "happy parent portrait dining",
+          title: "Athletic Focus",          description: "Perfect macronutrient balance for peak performance.",          bentoComponent: "reveal-icon",          icon: Zap
         },
         {
-          title: "Family Friendly",
-          description: "Healthy options that the whole family will love.",
-          bentoComponent: "reveal-icon",
-          icon: Users,
-          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg?_wi=2",
-          imageAlt: "happy parent portrait dining",
+          title: "Family Friendly",          description: "Healthy options that the whole family will love.",          bentoComponent: "reveal-icon",          icon: Users
         },
       ]}
       title="Why Crunch Club?"
@@ -150,25 +102,15 @@ export default function LandingPage() {
       author="Sarah Wijaya"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/portrait-woman-with-pear-grapefruit-hands-modern-kitchen-fruit-choice_169016-70075.jpg",
-          alt: "Customer 1",
-        },
+          src: "http://img.b2bpic.net/free-photo/portrait-woman-with-pear-grapefruit-hands-modern-kitchen-fruit-choice_169016-70075.jpg",          alt: "Customer 1"},
         {
-          src: "http://img.b2bpic.net/free-photo/woman-sprinkles-sliced-veggies-into-colander-close-view-salad-detail_169016-71088.jpg",
-          alt: "Customer 2",
-        },
+          src: "http://img.b2bpic.net/free-photo/woman-sprinkles-sliced-veggies-into-colander-close-view-salad-detail_169016-71088.jpg",          alt: "Customer 2"},
         {
-          src: "http://img.b2bpic.net/free-photo/woman-looking-bell-pepper-healthy-food-lifestyle-veggie-focus_169016-71068.jpg",
-          alt: "Customer 3",
-        },
+          src: "http://img.b2bpic.net/free-photo/woman-looking-bell-pepper-healthy-food-lifestyle-veggie-focus_169016-71068.jpg",          alt: "Customer 3"},
         {
-          src: "http://img.b2bpic.net/free-photo/young-pretty-smiling-woman-sporty-top-leggings-holding-apple-hand-dreamily-looking-camera-while-spending-time-outdoor-isolated_574295-886.jpg",
-          alt: "Customer 4",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-pretty-smiling-woman-sporty-top-leggings-holding-apple-hand-dreamily-looking-camera-while-spending-time-outdoor-isolated_574295-886.jpg",          alt: "Customer 4"},
         {
-          src: "http://img.b2bpic.net/free-photo/portrait-smiling-man-posing-studio_613910-9590.jpg",
-          alt: "Customer 5",
-        },
+          src: "http://img.b2bpic.net/free-photo/portrait-smiling-man-posing-studio_613910-9590.jpg",          alt: "Customer 5"},
       ]}
       ratingAnimation="slide-up"
       avatarsAnimation="slide-up"
@@ -182,12 +124,7 @@ export default function LandingPage() {
       title="Trusted by Jakarta's Active Community"
       description="We are proud to serve healthy meals to thousands of local professionals and athletes."
       names={[
-        "Healthy Living Daily",
-        "Jakarta Fitness Council",
-        "Senayan Business Hub",
-        "Organic Food Alliance",
-        "The Wellness Collective",
-      ]}
+        "Healthy Living Daily",        "Jakarta Fitness Council",        "Senayan Business Hub",        "Organic Food Alliance",        "The Wellness Collective"]}
     />
   </div>
 
@@ -202,15 +139,9 @@ export default function LandingPage() {
       faqsAnimation="slide-up"
       faqs={[
         {
-          id: "f1",
-          title: "Do you offer vegan options?",
-          content: "Yes, we have a dedicated section on our menu for plant-based and vegan dishes.",
-        },
+          id: "f1",          title: "Do you offer vegan options?",          content: "Yes, we have a dedicated section on our menu for plant-based and vegan dishes."},
         {
-          id: "f2",
-          title: "Is your restaurant family friendly?",
-          content: "Absolutely! We provide high chairs and a kid-friendly menu featuring healthy snacks.",
-        },
+          id: "f2",          title: "Is your restaurant family friendly?",          content: "Absolutely! We provide high chairs and a kid-friendly menu featuring healthy snacks."},
       ]}
     />
   </div>
@@ -220,29 +151,19 @@ export default function LandingPage() {
       logoText="Crunch Club"
       columns={[
         {
-          title: "Explore",
-          items: [
+          title: "Explore",          items: [
             {
-              label: "Menu",
-              href: "/menu",
-            },
+              label: "Menu",              href: "/menu"},
             {
-              label: "Reservations",
-              href: "/reservations",
-            },
+              label: "Reservations",              href: "/reservations"},
           ],
         },
         {
-          title: "Connect",
-          items: [
+          title: "Connect",          items: [
             {
-              label: "About",
-              href: "/about",
-            },
+              label: "About",              href: "/about"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
       ]}
