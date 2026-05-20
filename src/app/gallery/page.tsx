@@ -26,29 +26,17 @@ export default function LandingPage() {
       <NavbarStyleFullscreen
       navItems={[
         {
-          name: "Home",
-          id: "/",
-        },
+          name: "Home",          id: "/"},
         {
-          name: "Menu",
-          id: "/menu",
-        },
+          name: "Menu",          id: "/menu"},
         {
-          name: "About",
-          id: "/about",
-        },
+          name: "About",          id: "/about"},
         {
-          name: "Gallery",
-          id: "/gallery",
-        },
+          name: "Gallery",          id: "/gallery"},
         {
-          name: "Reserve",
-          id: "/reservations",
-        },
+          name: "Reserve",          id: "/reservations"},
         {
-          name: "Contact",
-          id: "/contact",
-        },
+          name: "Contact",          id: "/contact"},
       ]}
       brandName="Crunch Club"
     />
@@ -61,40 +49,24 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Modern Interior",
-          description: "Bright and airy dining room.",
-          bentoComponent: "media-stack",
-          items: [
+          title: "Modern Interior",          description: "Bright and airy dining room.",          bentoComponent: "media-stack",          items: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/fresh-tuna-salad-white-bowl_1203-7388.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/fresh-tuna-salad-white-bowl_1203-7388.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-fresh-sandwich_23-2148590162.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/high-angle-fresh-sandwich_23-2148590162.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/green-smoothie-glass_114579-8751.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/green-smoothie-glass_114579-8751.jpg"},
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg?_wi=3",
-          imageAlt: "healthy bowl salad fresh",
         },
         {
-          title: "Premium Ingredients",
-          description: "Fresh produce sourcing.",
-          bentoComponent: "media-stack",
-          items: [
+          title: "Premium Ingredients",          description: "Fresh produce sourcing.",          bentoComponent: "media-stack",          items: [
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/vegan-burgers-with-beans-vegetables_661915-283.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/vegan-burgers-with-beans-vegetables_661915-283.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll-with-tuna-corn-salad_1339-6840.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/wrap-salad-roll-with-tuna-corn-salad_1339-6840.jpg"},
             {
-              imageSrc: "http://img.b2bpic.net/free-photo/view-vegetables-arrangement_23-2149271092.jpg",
-            },
+              imageSrc: "http://img.b2bpic.net/free-photo/view-vegetables-arrangement_23-2149271092.jpg"},
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg?_wi=3",
-          imageAlt: "healthy bowl salad fresh",
         },
       ]}
       title="Restaurant Atmosphere"
@@ -110,21 +82,9 @@ export default function LandingPage() {
       description="Real feedback from our regular customers."
       testimonials={[
         {
-          id: "t1",
-          title: "Incredible!",
-          quote: "The atmosphere here is unmatched. It feels fresh the moment you walk in.",
-          name: "Dinda",
-          role: "Designer",
-          imageSrc: "http://img.b2bpic.net/free-photo/ecstatic-caucasian-girl-sitting-cafe-eating-salad-blithesome-woman-enjoying-fresh-vegetables_197531-17191.jpg",
-        },
+          id: "t1",          title: "Incredible!",          quote: "The atmosphere here is unmatched. It feels fresh the moment you walk in.",          name: "Dinda",          role: "Designer",          imageSrc: "http://img.b2bpic.net/free-photo/ecstatic-caucasian-girl-sitting-cafe-eating-salad-blithesome-woman-enjoying-fresh-vegetables_197531-17191.jpg"},
         {
-          id: "t2",
-          title: "My go-to lunch spot",
-          quote: "Consistency is key, and Crunch Club delivers every time.",
-          name: "Budi",
-          role: "Consultant",
-          imageSrc: "http://img.b2bpic.net/free-photo/closeup-businessman-using-laptop-lunch-break_637285-8692.jpg",
-        },
+          id: "t2",          title: "My go-to lunch spot",          quote: "Consistency is key, and Crunch Club delivers every time.",          name: "Budi",          role: "Consultant",          imageSrc: "http://img.b2bpic.net/free-photo/closeup-businessman-using-laptop-lunch-break_637285-8692.jpg"},
       ]}
     />
   </div>
@@ -134,29 +94,19 @@ export default function LandingPage() {
       logoText="Crunch Club"
       columns={[
         {
-          title: "Explore",
-          items: [
+          title: "Explore",          items: [
             {
-              label: "Menu",
-              href: "/menu",
-            },
+              label: "Menu",              href: "/menu"},
             {
-              label: "Reservations",
-              href: "/reservations",
-            },
+              label: "Reservations",              href: "/reservations"},
           ],
         },
         {
-          title: "Connect",
-          items: [
+          title: "Connect",          items: [
             {
-              label: "About",
-              href: "/about",
-            },
+              label: "About",              href: "/about"},
             {
-              label: "Contact",
-              href: "/contact",
-            },
+              label: "Contact",              href: "/contact"},
           ],
         },
       ]}
