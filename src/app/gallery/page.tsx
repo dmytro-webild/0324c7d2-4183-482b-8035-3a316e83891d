@@ -75,7 +75,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/green-smoothie-glass_114579-8751.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/wooden-bowl-with-salad_1220-193.jpg?_wi=3",
           imageAlt: "healthy bowl salad fresh",
         },
         {
@@ -93,7 +93,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/view-vegetables-arrangement_23-2149271092.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/copy-space-fresh-sandwich-table_23-2148454830.jpg?_wi=3",
           imageAlt: "healthy bowl salad fresh",
         },
       ]}
